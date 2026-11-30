@@ -1,0 +1,22 @@
+[
+  {"episode_id": "ep-001", "modality": "rgb", "steps": 148, "success": true, "violations": []},
+  {"episode_id": "ep-002", "modality": "rgb", "steps": 201, "success": true, "violations": []},
+  {"episode_id": "ep-003", "modality": "rgb", "steps": 96, "success": false, "violations": []},
+  {"episode_id": "ep-004", "modality": "rgb", "steps": 165, "success": true, "violations": []},
+  {"episode_id": "ep-005", "modality": "rgb", "steps": 142, "success": true, "violations": []},
+  {"episode_id": "ep-006", "modality": "depth", "steps": 172, "success": true, "violations": []},
+  {"episode_id": "ep-007", "modality": "depth", "steps": 188, "success": true, "violations": []},
+  {"episode_id": "ep-008", "modality": "depth", "steps": 240, "success": false, "violations": []},
+  {"episode_id": "ep-009", "modality": "depth", "steps": 156, "success": true, "violations": []},
+  {"episode_id": "ep-010", "modality": "depth", "steps": 174, "success": true, "violations": []},
+  {"episode_id": "ep-011", "modality": "proprio", "steps": 133, "success": true, "violations": []},
+  {"episode_id": "ep-012", "modality": "proprio", "steps": 157, "success": true, "violations": []},
+  {"episode_id": "ep-013", "modality": "proprio", "steps": 210, "success": true, "violations": ["joint_limit"]},
+  {"episode_id": "ep-014", "modality": "proprio", "steps": 121, "success": true, "violations": []},
+  {"episode_id": "ep-015", "modality": "proprio", "steps": 139, "success": true, "violations": []},
+  {"episode_id": "ep-016", "modality": "language", "steps": 88, "success": true, "violations": []},
+  {"episode_id": "ep-017", "modality": "language", "steps": 119, "success": true, "violations": []},
+  {"episode_id": "ep-018", "modality": "language", "steps": 305, "success": false, "violations": []},
+  {"episode_id": "ep-019", "modality": "language", "steps": 97, "success": true, "violations": []},
+  {"episode_id": "ep-020", "modality": "language", "steps": 104, "success": true, "violations": []}
+]
